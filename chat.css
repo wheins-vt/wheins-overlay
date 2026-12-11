@@ -21,7 +21,7 @@
     --bubble-radius: 9px;
     --bubble-pad-y: 4px;   /* jarak teks ke frame atas/bawah (kecilkan = bubble lebih pendek) */
     --bubble-pad-x: 6px;   /* jarak teks ke frame kiri/kanan (kecilkan = bubble lebih sempit) */
-    --bubble-border-img: url("https://cdn.jsdelivr.net/gh/USERNAME/REPO/img/bubble-border.png");
+    --bubble-border-img: url("https://cdn.jsdelivr.net/gh/wheins-vt/wheins-overlay/img/bubble-border.png");
     --bubble-border-scale: 0.21;   /* UKURAN FRAME: makin besar makin tebal & besar ornamennya (0 = border mati). Coba 0.15 - 0.3 */
     --bubble-border-thick: 105;    /* tebal garis frame di GAMBAR ASLI (px). Gambarmu: ~105 */
     --bubble-border-w: calc(var(--bubble-border-thick) * var(--bubble-border-scale) * 1px);  /* (otomatis) tebal border di layar */
@@ -120,7 +120,7 @@
     --gift-text-size: 28px;          /* tulisan gift (baris utama) */
     --gift-sub-size: 20px;           /* nominal gift di bawahnya */
     --gift-bar-grad: linear-gradient(to right, #A88B3C 0%, #6B5420 18%, #6B5420 82%, #A88B3C 100%);   /* warna batang atas & bawah kartu gift */
-    --scroll-left-img: url("https://cdn.jsdelivr.net/gh/USERNAME/REPO/img/scroll-left.png");
+    --scroll-left-img: url("https://cdn.jsdelivr.net/gh/wheins-vt/wheins-overlay/img/scroll-left.png");
     --scroll-skala: 0.7;           /* >>> UKURAN GULUNGAN: 1 = sekarang, 0.7 = 70% (lebih kecil), 0.5 = setengah, 1.2 = lebih besar <<< */
     --scroll-w: calc(100px * var(--scroll-skala));   /* (otomatis) lebar gulungan */
     --scroll-box: 260px;         /* kotak penampung gulungan (biarkan, hanya batas lebar maksimal) */
@@ -134,16 +134,16 @@
     /* ---------- 10. HIASAN BUBBLE PER ROLE (semua platform) ---------- */
     
     /* MODERATOR: pojok kanan atas + pojok kiri bawah */
-    --mod-deco-tr-img: url("https://cdn.jsdelivr.net/gh/USERNAME/REPO/img/mod-deco-tr.png");
+    --mod-deco-tr-img: url("https://cdn.jsdelivr.net/gh/wheins-vt/wheins-overlay/img/mod-deco-tr.png");
     --mod-deco-tr-w: 84px;  --mod-deco-tr-h: 84px;   /* ukuran hiasan */
     --mod-deco-tr-x: -3px;  --mod-deco-tr-y: 40px;      /* geser: x + ke kanan, y + ke bawah */
     --mod-deco-tr-sx: 1;  --mod-deco-tr-sy: 1;        /* -1 = dibalik (mirror) horizontal / vertikal */
-    --mod-deco-bl-img: url("https://cdn.jsdelivr.net/gh/USERNAME/REPO/img/mod-deco-bl.png");
+    --mod-deco-bl-img: url("https://cdn.jsdelivr.net/gh/wheins-vt/wheins-overlay/img/mod-deco-bl.png");
     --mod-deco-bl-w: 64px;  --mod-deco-bl-h: 64px;   /* ukuran hiasan */
     --mod-deco-bl-x: 15px;  --mod-deco-bl-y: -20px;      /* geser: x + ke kanan, y + ke bawah */
     --mod-deco-bl-sx: 1;  --mod-deco-bl-sy: 1;        /* -1 = dibalik (mirror) horizontal / vertikal */
     /* MEMBER / RESIDENT: tengah sisi kanan */
-    --member-deco-r-img: url("https://cdn.jsdelivr.net/gh/USERNAME/REPO/img/member-deco-r.png");
+    --member-deco-r-img: url("https://cdn.jsdelivr.net/gh/wheins-vt/wheins-overlay/img/member-deco-r.png");
     --member-deco-r-w: 90px;  --member-deco-r-h: 90px;   /* ukuran hiasan */
     --member-deco-r-x: 10px;  --member-deco-r-y: 0px;      /* geser: x + ke kanan, y + ke bawah */
     --member-deco-r-sx: 1;  --member-deco-r-sy: 1;        /* -1 = dibalik (mirror) horizontal / vertikal */
@@ -166,11 +166,11 @@
     --vip-deco-tr-x: -3px;  --vip-deco-tr-y: 40px;      /* geser: x + ke kanan, y + ke bawah */
     --vip-deco-tr-sx: 1;  --vip-deco-tr-sy: 1;        /* -1 = dibalik (mirror) horizontal / vertikal */
     /* OWNER: tengah sisi kiri + tengah sisi kanan */
-    --owner-deco-l-img: url("https://cdn.jsdelivr.net/gh/USERNAME/REPO/img/owner-deco-l.png");
+    --owner-deco-l-img: url("https://cdn.jsdelivr.net/gh/wheins-vt/wheins-overlay/img/owner-deco-l.png");
     --owner-deco-l-w: 84px;  --owner-deco-l-h: 84px;   /* ukuran hiasan */
     --owner-deco-l-x: 10px;  --owner-deco-l-y: 0px;      /* geser: x + ke kanan, y + ke bawah */
     --owner-deco-l-sx: 1;  --owner-deco-l-sy: 1;        /* -1 = dibalik (mirror) horizontal / vertikal */
-    --owner-deco-r-img: url("https://cdn.jsdelivr.net/gh/USERNAME/REPO/img/owner-deco-r.png");
+    --owner-deco-r-img: url("https://cdn.jsdelivr.net/gh/wheins-vt/wheins-overlay/img/owner-deco-r.png");
     --owner-deco-r-w: 90px;  --owner-deco-r-h: 90px;   /* ukuran hiasan */
     --owner-deco-r-x: 5px;  --owner-deco-r-y: 0px;      /* geser: x + ke kanan, y + ke bawah */
     --owner-deco-r-sx: 1;  --owner-deco-r-sy: 1;        /* -1 = dibalik (mirror) horizontal / vertikal */
